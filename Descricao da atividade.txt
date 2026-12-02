@@ -1,0 +1,5 @@
+Utilizar todos os conhecimentos para identificar o motivo do arquivo não funcionar.
+
+Obs.: O arquivo irá abrir no browser de internet.
+
+Ele ficará algo parecido com a imagem: https://www.google.com/search?q=streamlit+forms+example&sca_esv=ecd6a977a115267d&rlz=1C1GCEU_pt-BRBR1116BR1117&udm=2&biw=1920&bih=945&sxsrf=ADLYWILu_wfbCGWOH7XqIXTS8Gr0-jtjAw%3A1728676820385&ei=1IMJZ6WZF4Xe5OUPhZGB6Ac&ved=0ahUKEwil073-joeJAxUFL7kGHYVIAH0Q4dUDCBA&uact=5&oq=streamlit+forms+example&gs_lp=Egxnd3Mtd2l6LXNlcnAiF3N0cmVhbWxpdCBmb3JtcyBleGFtcGxlSLIKUNwEWNIJcAF4AJABAJgBf6ABzgSqAQMwLjW4AQPIAQD4AQGYAgOgAu0BwgIFEAAYgATCAgYQABgHGB7CAgQQABgewgIIEAAYBxgIGB6YAwCIBgGSBwMxLjKgB-EM&sclient=gws-wiz-serp#vhid=P3qifgZP7bR3_M&vssid=mosaic
